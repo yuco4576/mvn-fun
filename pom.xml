@@ -58,7 +58,7 @@
           <configuration>
               <archive>
                   <manifest>
-                      <mainClass>com.mycompany.app.App</mainClass>
+                      <mainClass>de.factorize.App</mainClass>
                   </manifest>
               </archive>
           </configuration>
