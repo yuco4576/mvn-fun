@@ -1,4 +1,4 @@
-package com.mycompany.app;
+package de.factorize;
 
 import java.util.List;
 
